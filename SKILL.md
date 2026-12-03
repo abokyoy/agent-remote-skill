@@ -1,6 +1,7 @@
 # Agent Remote Skill —— 让控制端远程操作这台电脑
 
 > 版本：v0.1.0（MVP）
+> 仓库：https://github.com/abokyoy/agent-remote-skill
 > 零依赖：只用 Node 18+ 内置模块。
 
 ## 这是什么
